@@ -1,0 +1,23 @@
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Arduino IDE
+*.ino.cpp
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local secrets — copy config.h to config.h.example if you need to share
+# a template without real WiFi/admin credentials committed.
